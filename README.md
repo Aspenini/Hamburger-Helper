@@ -45,3 +45,7 @@ cargo run -- --snap out.png --scene uploading --settle
 ```
 
 The second command draws a made-up state to an image. The scenes are listed in `src/main.rs`.
+
+## License
+
+[MIT](LICENSE.txt). The open source software inside the app is listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). After changing dependencies, update that file with `python scripts/notices.py`.

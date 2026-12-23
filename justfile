@@ -21,7 +21,7 @@ build:
 
     if (Test-Path target\dist) { Remove-Item target\dist -Recurse -Force }
     $null = New-Item target\dist -ItemType Directory
-    Compress-Archive target\release\hamburger-helper.exe "target\dist\HamburgerHelper-$version-portable.zip"
+    Compress-Archive target\release\hamburger-helper.exe, LICENSE.txt, THIRD_PARTY_NOTICES.txt "target\dist\HamburgerHelper-$version-portable.zip"
     & $iscc /Qp "/DAppVersion=$version" installer.iss
     if ($LASTEXITCODE) { exit $LASTEXITCODE }
 
