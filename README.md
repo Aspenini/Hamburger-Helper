@@ -10,6 +10,16 @@ cargo run --release
 
 The finished app is `target/release/hamburger-helper.exe`. It's a single file you can put anywhere.
 
+## Package it for Windows
+
+```
+just build
+```
+
+This puts a portable zip and an installer in `target/dist`. It needs [just](https://just.systems) and [Inno Setup](https://jrsoftware.org/isinfo.php) 6 or 7. The version number comes from `Cargo.toml`.
+
+The installer needs no admin rights. It installs to `%LOCALAPPDATA%\Programs\Hamburger Helper` and adds a Start menu shortcut. Uninstalling leaves your settings alone.
+
 ## Use it
 
 1. Drop your exported game folder on the window, or press **Add a game**.
